@@ -1,0 +1,121 @@
+There's no star floor. A repo with 12 stars and a careful maintainer belongs here more than a 40,000-star repo nobody has touched since 2021. What the bot checks instead is whether the repo is real, open source, documented and alive.
+
+Every check below runs when you [submit](Submitting-a-Repo). If one fails, the bot's comment quotes the message in the last column, so you can search this page for it.
+
+## The checks at a glance
+
+| # | Check | Passes when | The bot says, if it fails |
+| --- | --- | --- | --- |
+| 1 | [Repo exists](#1-the-repo-exists-and-is-public) | GitHub can find it publicly | "We couldn't find that repo on GitHub. Is it public?" |
+| 2 | [Old enough](#2-at-least-30-days-old) | Created 30 or more days ago | "New repos need to be at least 30 days old..." |
+| 3 | [Recently pushed](#3-a-push-in-the-last-90-days) | A push in the last 90 days | "This repo hasn't had a push in the last 90 days." |
+| 4 | [Not archived](#4-not-archived) | Not archived on GitHub | "This repo is archived. Unarchive it to be listed." |
+| 5 | [Not a bare fork](#5-forks-need-their-own-commits) | Not a fork, or a fork with its own commits | "Forks need their own commits to be listed." |
+| 6 | [Open-source license](#6-an-open-source-license) | An OSI-approved license is found | One of three license messages |
+| 7 | [Real README](#7-a-real-readme) | A README with at least 300 characters of prose | "Add a README..." or "Your README needs a bit more detail..." |
+| 8 | [Repo description](#8-a-repo-description) | The repo's About box has a description | "Add a short description to the repo..." |
+| 9 | [Not deprecated](#9-not-marked-deprecated) | The repo doesn't call itself deprecated or unmaintained | "This repo says it's "deprecated"..." |
+| 10 | [2 of 7 extras](#10-at-least-2-of-7-extras) | Two or more community extras | "Add at least two of these to the repo: ..." |
+
+Your own description, the one you type into the form, has separate rules. They're on [Submitting a Repo](Submitting-a-Repo#writing-the-description). Your account has to pass the [Trust Checks](Trust-Checks) too.
+
+## 1. The repo exists and is public
+
+The bot looks the repo up through the GitHub API. Private repos, typos and deleted repos all fail here.
+
+**Fix:** check the spelling of `owner/name`, and make sure the repo is public. If it was renamed, either name works, because the bot follows GitHub's redirect.
+
+## 2. At least 30 days old
+
+Counted from the date the repo was created on GitHub. A month filters out the weekend projects that are never touched again, and the repos made only to be listed.
+
+**Fix:** wait. Come back once the repo is a month old.
+
+## 3. A push in the last 90 days
+
+The bot reads the repo's last push date. A push to any branch counts.
+
+**Fix:** push something. If the project is finished and stable, that's fine, but it needs a sign of life in the last three months to be listed.
+
+## 4. Not archived
+
+An archived repo is read-only on GitHub, which tells people it's done.
+
+**Fix:** unarchive it under **Settings > General > Danger Zone**, if it's yours and still maintained.
+
+## 5. Forks need their own commits
+
+A fork passes when its default branch is ahead of its parent's default branch, which means it has commits of its own. A fork that only mirrors its parent should be listed as the parent.
+
+**Fix:** submit the original repo instead, or push the fork's own work to its default branch.
+
+## 6. An open-source license
+
+The license has to be on the [OSI-approved list](https://opensource.org/licenses). Source-available licenses don't qualify, however open they feel.
+
+The bot looks in this order and stops at the first answer:
+
+1. **GitHub's own detection.** This is the license GitHub shows in the repo's sidebar. If GitHub names an OSI license, the check passes. If it names a license that isn't OSI-approved, the check fails. If it shows nothing, or just "Other", the bot keeps looking.
+2. **License files in the root folder,** when GitHub found nothing. The bot reads up to 5 files named like `LICENSE`, `LICENCE`, `COPYING` or `UNLICENSE`, including versions such as `LICENSE.md`, `LICENSE.txt` or `LICENSE-MIT`. It accepts an `SPDX-License-Identifier:` line, or the standard text of a common license (MIT, Apache-2.0, the BSD and GPL families, MPL-2.0, ISC, the Unlicense and a few more). Symlinked license files aren't followed.
+3. **The README's License section,** when there's no license file at all. The bot reads the first two lines under a heading called "License" or "Licence" and looks for a license name, such as "MIT" or "Apache 2.0".
+
+In steps 2 and 3, a mention of a source-available license fails the check outright, even if another license file names an OSI license. That covers the Server Side Public License, the Business Source License, the Elastic License, the Redis Source Available License, the Commons Clause, PolyForm, the Functional Source License, Fair Source and the JSON License.
+
+### The three license messages
+
+| Message | What it means | Fix |
+| --- | --- | --- |
+| "We need an open-source license GitHub can recognise (like MIT or Apache-2.0)." | GitHub detected a license, and it isn't OSI-approved. | Switch to an OSI-approved license, if it's your repo. |
+| "This repo's license (*name*) isn't an open-source license, so it can't be listed." | The bot found a source-available license, and the message names it. | The same. A dual license only passes if no license file names the source-available one. |
+| "We couldn't find an open-source license..." | Nothing the bot could read named a license. See below. | Add a standard LICENSE file. |
+
+### Fixing "We couldn't find an open-source license"
+
+This usually means the license exists but is written in a way no tool can read: a custom preamble, a reworded MIT, or a mention buried in a docs folder.
+
+1. Pick a license at [choosealicense.com](https://choosealicense.com/) and copy its text unchanged. Only fill in the year and the name.
+2. Save it as `LICENSE` in the root of the repo, on the default branch.
+3. Open the repo page and check that the license now shows in the sidebar. GitHub can take a few minutes to update it.
+4. Submit again.
+
+Can't change the repo because it isn't yours? Open an issue on that repo asking the maintainer to add a standard LICENSE file. Most say yes.
+
+## 7. A real README
+
+The repo needs a README, and that README needs at least 300 characters of actual prose. That's a short paragraph. The bot doesn't count headings, code blocks, images, HTML tags or link addresses, though it does count a link's text. A README that's only a title, a badge row and an install command fails.
+
+**Fix:** write a paragraph or two about what the project does, who it's for and how to start using it.
+
+## 8. A repo description
+
+The one-line description in the repo's **About** box, on the right of the repo page. It's separate from the description you type into the form, though the bot falls back on it if yours breaks the [description rules](Submitting-a-Repo#writing-the-description).
+
+**Fix:** select the gear icon next to **About** on the repo page and add a sentence.
+
+## 9. Not marked deprecated
+
+The bot looks for the words "deprecated", "unmaintained" or "no longer maintained" in the repo description and in the first 500 characters of the README. The match is on whole words, and it doesn't read context, so "drops support for deprecated APIs" near the top of a README trips it too.
+
+**Fix:** if the project is maintained, reword the line, or move it further down the README.
+
+## 10. At least 2 of 7 extras
+
+These are the signs a project expects other people to use it. Any two will do.
+
+| Extra | What counts |
+| --- | --- |
+| A topic | At least one topic on the repo, set under **About** |
+| A CONTRIBUTING guide | A CONTRIBUTING file GitHub recognises in its community profile |
+| A code of conduct | A CODE_OF_CONDUCT file GitHub recognises |
+| An issue or pull request template | An issue or PR template GitHub recognises |
+| A SECURITY policy | `SECURITY.md` in the root, `.github/` or `docs/` |
+| GitHub Actions workflows | At least one file in `.github/workflows/` |
+| A release | A published GitHub release. A tag on its own doesn't count. |
+
+The bot's message lists the extras it didn't find.
+
+**Fix:** the quickest are a topic or two (about 10 seconds) and a release. GitHub's **Insights > Community standards** page shows which community files you already have, and it can add templates for the rest.
+
+## After you're listed
+
+The weekly health check doesn't re-run this whole list. It watches for a smaller set of problems: a repo that disappears, loses its license or README, gets archived, calls itself deprecated, or goes a year without a push. [Removal Policy](Removal-Policy) explains what happens then.
