@@ -4,7 +4,7 @@ The check also gives owners a fair warning and a way back.
 
 ## The weekly health check
 
-Every Monday at 06:00 UTC, the bot re-checks every listed, warned and archived entry. A single entry can also be checked on demand, which is what a "dead" [report](Reporting-an-Entry) triggers.
+Every Monday at 06:45 UTC, the bot re-checks every listed, warned and archived entry. A single entry can also be checked on demand, which is what a "dead" [report](Reporting-an-Entry) triggers.
 
 The health check is lighter than the [Quality Bar](Quality-Bar) you pass to get in. It looks for two kinds of problem:
 
@@ -13,13 +13,14 @@ The health check is lighter than the [Quality Bar](Quality-Bar) you pass to get 
 | The repo is archived on GitHub | [Warning](#warnings), then the archive |
 | The repo calls itself deprecated, unmaintained or no longer maintained | Warning, then the archive |
 | No push in over a year | Warning, then the archive |
-| The repo is gone (deleted, made private, or returns 404) | [Removal](#removal) |
+| The repo is gone (deleted, made private, returns 404, taken down under a DMCA notice or blocked by GitHub) | [Removal](#removal) |
+| A different repo now lives at the name | Removal, and I'm asked to check which repo is the real one |
 | No OSI license any more | Removal |
 | No README any more, or one under 300 characters of prose | Removal |
 
-If GitHub can't give a clear answer for one repo, for example a README it can't read, the bot skips that repo this week. If GitHub is down, the whole run stops and nothing changes. A missed weekly run is re-run within about a day. Nothing is removed because of a hiccup.
+If GitHub can't give a clear answer for one repo, for example a README it can't read, the bot skips that repo this week. If it still can't tell after 3 weeks running, it opens an issue for me. If GitHub is down, the whole run stops and nothing changes. A missed weekly run is re-run within about a day. Nothing is removed because of a hiccup.
 
-Every step below is announced in a comment on the entry's Discussion, so anyone watching the thread sees it.
+Every step below, apart from a rename, is announced in a comment on the entry's Discussion, so anyone watching the thread sees it.
 
 ## Warnings
 
@@ -54,7 +55,9 @@ A removed entry is gone from the list and the archive. If the repo is fixed late
 
 ## Renames and transfers
 
-When a repo is renamed or moves to a new owner, GitHub redirects the old name, and the bot follows it. At the next weekly check, the entry takes the new `owner/name`, the Discussion is retitled to match, and the Likes carry over. Nothing else changes. Renames are followed automatically; the entry and its Likes thread are retitled, with no notice.
+When a repo is renamed or moves to a new owner, the bot follows it by its GitHub repo ID, so it still finds it even if the old name's redirect is gone. At the next weekly check, the entry takes the new `owner/name`, the Discussion is retitled to match, and the Likes carry over. Nothing else changes. Renames are followed automatically; the entry and its Likes thread are retitled, with no notice.
+
+If someone else's repo turns up at the old name, it inherits nothing. The entry gets a removal notice, and I check which repo is the real one.
 
 Sometimes two entries end up pointing at the same repo, for example when a project absorbs another. The entry that was listed first is kept. The other is folded into it: it's taken off the list, its Discussion gets a comment explaining why and a title starting "Removed:", and Likes count on the kept entry's thread from then on.
 

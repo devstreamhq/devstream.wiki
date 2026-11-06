@@ -21,15 +21,15 @@ The bot answers on the issue, usually within a few minutes.
 
 | Result | What you see |
 | --- | --- |
-| Accepted | The issue gets the `accepted` label and a comment. The bot opens a pull request that adds the repo to `data/entries.json`, and it merges on its own once the checks pass. Within the hour the repo gets its own Discussion, and Likes start counting. |
+| Accepted | The issue gets the `accepted` label and a comment. The bot opens a pull request that adds the repo to `data/entries.json`, and it merges on its own once the checks pass. The repo gets its own Discussion as soon as the pull request merges (within the hour at the latest), and Likes start counting. |
 | Rejected | A comment lists every reason, and the issue closes with the `rejected` label. Fix what it says, then open a **new** submission. Editing the old issue doesn't run the checks again. |
 | Something broke on my side | A comment says so, and I'm pinged. You don't need to do anything. |
 
-If GitHub drops the run, a sweeper picks the submission up again within about 15 minutes.
+If GitHub drops the run, a sweeper picks the submission up again, usually within half an hour.
 
 ## Writing the description
 
-The description is the line people read under the repo name, so the rules keep it readable and keep spam out. The bot tidies it first: extra spaces go, and trailing `!`, `?`, `,`, `;` or `:` become a single full stop.
+The description is the line people read under the repo name, so the rules keep it readable and keep spam out. The bot tidies it first: extra spaces go, and any run of `!`, `?`, `,`, `;`, `:` or `.` at the end becomes a single full stop, or a single question mark if there was a `?` in it.
 
 | Rule | Example that fails |
 | --- | --- |
@@ -42,7 +42,7 @@ The description is the line people read under the repo name, so the rules keep i
 | One alphabet per word, so no Latin letters mixed with Cyrillic or Greek | A word that swaps a Latin "a" for a Cyrillic one |
 | No wording from the spam blocklist (SEO, casino, scam and similar) | |
 
-Product names such as `Node.js` and `Vue.js` are fine. Short ALL CAPS words such as `CLI`, `HTTP` or `JSON` are fine too.
+An emoji built from several joined together, like a family, counts as one. Product names such as `Node.js` and `Vue.js` are fine. Short ALL CAPS words such as `CLI`, `HTTP` or `JSON` are fine too.
 
 If your description fails, the bot tries the repo's own GitHub description through the same rules. When that one passes, it's used instead. When both fail, the submission is rejected with the reason your description failed.
 

@@ -36,7 +36,7 @@ Yes, once, like everyone else. Nobody's Like counts for more.
 
 ### What happens if someone buys Likes for a repo?
 
-A sudden spike of Likes from young accounts gets the entry flagged, held out of Trending and sent to me for review. Sock puppets that turn up in a review stop counting everywhere. See [How I stop Like-gaming](Likes-and-Ranking#how-i-stop-like-gaming).
+A sudden spike of Likes from accounts only a few months old gets the entry flagged, held out of Trending and sent to me for review. Sock puppets that turn up in a review stop counting everywhere. See [How I stop Like-gaming](Likes-and-Ranking#how-i-stop-like-gaming).
 
 ## Leaving the list
 
@@ -46,7 +46,7 @@ Fix what the warning said, which for a quiet year means a single push. At the ne
 
 ### I renamed my repo. Will I lose my Likes?
 
-No. The bot follows GitHub's redirect at the next weekly check, renames the entry and its Discussion, and the Likes stay put. See [Renames and transfers](Removal-Policy#renames-and-transfers).
+No. The bot follows the repo by its GitHub ID at the next weekly check, renames the entry and its Discussion, and the Likes stay put. See [Renames and transfers](Removal-Policy#renames-and-transfers).
 
 ### I own a listed repo and want it taken off.
 

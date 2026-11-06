@@ -25,7 +25,7 @@ A contribution here is anything on your GitHub contribution graph: commits, issu
 | Like an entry | The trust rule | [Likes and Ranking](Likes-and-Ranking) |
 | File a report | Nothing to get it filed. The bot closes incomplete forms, reports on repos that aren't listed, and a sixth report in 24 hours. Every other report gets `needs-review` for me to read. | [Reporting an Entry](Reporting-an-Entry) |
 | File a report the bot acts on | The trust rule, plus no more than 5 reports in 24 hours | [Reporting an Entry](Reporting-an-Entry#what-the-bot-does-with-it) |
-| Count toward hiding an entry | The trust rule, plus an established account | [Established accounts](#established-accounts) |
+| Count toward hiding an entry | The trust rule, plus an established account. Only spam reports count toward the 3; one malicious report hides the entry on its own. | [Established accounts](#established-accounts) |
 
 ## Established accounts
 

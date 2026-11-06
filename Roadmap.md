@@ -19,17 +19,11 @@ Everything between "the bots work" and "people can use it":
 
 ## v0.2 Trust & Trending
 
-Hardening, mostly where someone would try to cheat or knock a bot over:
-
-- storing each entry's repo ID, so a deleted repo's name can't be taken over by someone else;
-- keeping Like-burst records safe when a write fails;
-- letting old reports expire, and remembering when a hidden entry has been cleared;
-- catching restrictions written into the prose of an otherwise open-source license;
-- sending a submission to me when the bot can't decide it, instead of leaving it waiting.
+Hardening, mostly where someone would try to cheat or knock a bot over. Most of this has already landed: entries are tracked by repo ID, Like-burst records survive a failed write, old reports expire, license restrictions are caught, and a submission the bot can't decide comes to me. What's left is on the board.
 
 ## v0.3 Polish
 
-Edge cases and tidying in the description filter, the README and community checks, the GitHub client and the data files.
+Edge cases and tidying in the description filter, the README and community checks, the GitHub client and the data files. Much of this landed early too; the board shows what's left.
 
 ## Have an idea?
 

@@ -15,7 +15,7 @@ Every check below runs when you [submit](Submitting-a-Repo). If one fails, the b
 | 7 | [Real README](#7-a-real-readme) | A README with at least 300 characters of prose | "Add a README..." or "Your README needs a bit more detail..." |
 | 8 | [Repo description](#8-a-repo-description) | The repo's About box has a description | "Add a short description to the repo..." |
 | 9 | [Not deprecated](#9-not-marked-deprecated) | The repo doesn't call itself deprecated or unmaintained | "This repo says it's "deprecated"..." |
-| 10 | [2 of 7 extras](#10-at-least-2-of-7-extras) | Two or more community extras | "Add at least two of these to the repo: ..." |
+| 10 | [2 of 7 extras](#10-at-least-2-of-7-extras) | Two or more community extras | "Add at least two of these to the repo: ..." or "Add one more of these..." |
 
 Your own description, the one you type into the form, has separate rules. They're on [Submitting a Repo](Submitting-a-Repo#writing-the-description). Your account has to pass the [Trust Checks](Trust-Checks) too.
 
@@ -53,6 +53,8 @@ A fork passes when its default branch is ahead of its parent's default branch, w
 
 The license has to be on the [OSI-approved list](https://opensource.org/licenses). Source-available licenses don't qualify, however open they feel.
 
+Learning & Resources is the one exception. Its entries are mostly text, so it also takes CC0-1.0, CC-BY-4.0 and CC-BY-SA-4.0. Other categories don't.
+
 The bot looks in this order and stops at the first answer:
 
 1. **GitHub's own detection.** This is the license GitHub shows in the repo's sidebar. If GitHub names an OSI license, the check passes. If it names a license that isn't OSI-approved, the check fails. If it shows nothing, or just "Other", the bot keeps looking.
@@ -61,13 +63,15 @@ The bot looks in this order and stops at the first answer:
 
 In steps 2 and 3, a mention of a source-available license fails the check outright, even if another license file names an OSI license. That covers the Server Side Public License, the Business Source License, the Elastic License, the Redis Source Available License, the Commons Clause, PolyForm, the Functional Source License, Fair Source and the JSON License.
 
+A standard license with a restriction tacked on, such as "MIT, but not for commercial use", fails too. The message names it as, say, "MIT with an added restriction".
+
 ### The three license messages
 
 | Message | What it means | Fix |
 | --- | --- | --- |
 | "We need an open-source license GitHub can recognise (like MIT or Apache-2.0)." | GitHub detected a license, and it isn't OSI-approved. | Switch to an OSI-approved license, if it's your repo. |
-| "This repo's license (*name*) isn't an open-source license, so it can't be listed." | The bot found a source-available license, and the message names it. | The same. A dual license only passes if no license file names the source-available one. |
-| "We couldn't find an open-source license..." | Nothing the bot could read named a license. See below. | Add a standard LICENSE file. |
+| "This repo's license (*name*) isn't an open-source license, so it can't be listed." | The bot found a source-available license, or a standard one with an added restriction, and the message names it. | The same. A dual license only passes if no license file names the source-available one. |
+| "We couldn't find an open-source license..." | Nothing the bot could read named a license. For Learning & Resources, the message adds that CC licenses are accepted there. See below. | Add a standard LICENSE file. |
 
 ### Fixing "We couldn't find an open-source license"
 
@@ -94,9 +98,12 @@ The one-line description in the repo's **About** box, on the right of the repo p
 
 ## 9. Not marked deprecated
 
-The bot looks for the words "deprecated", "unmaintained" or "no longer maintained" in the repo description and in the first 500 characters of the README. The match is on whole words, and it doesn't read context, so "drops support for deprecated APIs" near the top of a README trips it too.
+The bot looks for "deprecated", "unmaintained" or "no longer maintained" in two places.
 
-**Fix:** if the project is maintained, reword the line, or move it further down the README.
+- **The repo description.** Any of those words, anywhere, counts.
+- **The first 500 characters of the README.** Here the bot only looks for lines that say it about the project: a line starting "Deprecated", a "Status: unmaintained" line, "This project is no longer maintained", or "(deprecated)" in the title. So "drops support for deprecated APIs" in a README is fine.
+
+**Fix:** if the project is maintained, reword the description or that README line.
 
 ## 10. At least 2 of 7 extras
 
@@ -112,10 +119,10 @@ These are the signs a project expects other people to use it. Any two will do.
 | GitHub Actions workflows | At least one file in `.github/workflows/` |
 | A release | A published GitHub release. A tag on its own doesn't count. |
 
-The bot's message lists the extras it didn't find.
+The bot's message lists the extras it didn't find. If you already have one, it asks for one more.
 
 **Fix:** the quickest are a topic or two (about 10 seconds) and a release. GitHub's **Insights > Community standards** page shows which community files you already have, and it can add templates for the rest.
 
 ## After you're listed
 
-The weekly health check doesn't re-run this whole list. It watches for a smaller set of problems: a repo that disappears, loses its license or README, gets archived, calls itself deprecated, or goes a year without a push. [Removal Policy](Removal-Policy) explains what happens then.
+The weekly health check doesn't re-run this whole list. It watches for a smaller set of problems: a repo that disappears or is taken down, is replaced by a different repo at the same name, loses its license or README, gets archived, calls itself deprecated, or goes a year without a push. [Removal Policy](Removal-Policy) explains what happens then.

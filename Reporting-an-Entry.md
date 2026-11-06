@@ -29,12 +29,15 @@ The bot usually replies shortly. It closes a report itself if the form is incomp
 | Reason | What happens now |
 | --- | --- |
 | Malicious | If you have an [established account](Trust-Checks#established-accounts), the entry is hidden at once while I review it. Otherwise it's queued. |
-| Spam or SEO, Something else | Once 3 different established accounts have open reports on the same entry, it's hidden while I review it. Until then, each report is queued. Only "Spam or SEO" and "Something else" reports count toward the 3. Malicious reports are handled separately, as above. |
-| Dead or abandoned | The bot runs the [health check](Removal-Policy#the-weekly-health-check) on that repo right away, instead of waiting for Monday. |
+| Spam or SEO | Once 3 different established accounts have open spam reports on the same entry, it's hidden while I review it. Until then, each report is queued. Malicious reports are handled separately, as above. |
+| Dead or abandoned | The bot runs the [health check](Removal-Policy#the-weekly-health-check) on that repo straight away, instead of waiting for Monday. If it was checked in the last day, or a lot of checks are already queued, I take it instead. A failing check starts the usual removal notice; it doesn't take the entry off on the spot. |
 | Replaced by something better | Labelled `superseded` and queued. I compare the two and decide what stays listed. |
 | Wrong category | Queued for me. |
+| Something else | Queued for me. These never hide an entry on their own. |
 
-Hidden means off the list, not deleted. If the review finds nothing wrong, I put it back.
+Spam reports older than 30 days don't count toward a hide.
+
+Hidden means off the list, not deleted. If the review finds nothing wrong, I put it back, and the reports from before that don't count toward hiding it again.
 
 I make the final call on every reported entry that reaches review. The replacement in a "Replaced by" report is only listed if it passes the [Quality Bar](Quality-Bar) like any other repo.
 
@@ -43,7 +46,7 @@ I make the final call on every reported entry that reaches review. The replaceme
 These still get `needs-review`, but the bot doesn't hide anything or count them toward a hide:
 
 - **Your account doesn't pass the [trust rule](Trust-Checks).** The report waits for me to read it.
-- **Your account isn't established yet.** A malicious, spam or "something else" report is queued, but it can't hide an entry.
+- **Your account isn't established yet.** A malicious or spam report is queued, but it can't hide an entry.
 - **The entry is already hidden.** Your report joins the review that's already open.
 
 And these are closed straight away:

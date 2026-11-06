@@ -39,7 +39,7 @@ Entries with a [health warning](Removal-Policy#warnings) stay listed and ranked 
 
 The **Trending** tab ranks entries by the Likes they gained over the past week. The bot compares today's count with the snapshot from a week ago, or with the oldest snapshot from the past week if that one is missing. The rank arrows and the Likes column use the same comparison.
 
-A repo needs a handful of new Likes in that week to appear, so one or two won't get it there. Newly submitted repos join Trending once they've been listed for a week. Flagged repos stay off Trending until I've reviewed them.
+A repo needs at least 5 new Likes that week to appear. Newly submitted repos join Trending once they've been listed for a week; repos from the launch seed list don't wait. Flagged repos stay off Trending until I've reviewed them, and so does an entry whose name a different repo has taken over, until the health check sorts it out.
 
 ## New
 
@@ -63,7 +63,7 @@ Sock puppets are the obvious way to cheat a list like this: make a pile of accou
 
 **The trust rule.** Accounts younger than 30 days, and accounts with no activity at all, don't count. A fresh batch of throwaway accounts moves nothing.
 
-**Burst detection.** A sudden spike of Likes, mostly from young accounts, is what bought votes look like. When the bot sees one, it flags the entry and opens an issue for me to review. While the flag is on:
+**Burst detection.** A sudden spike of Likes, mostly from accounts that pass the trust rule but are only a few months old, is what bought votes look like. When the bot sees one, it flags the entry and opens an issue for me to review. While the flag is on:
 
 - the entry stays listed and ranked as normal;
 - its Likes still count;
