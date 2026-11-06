@@ -21,27 +21,27 @@ Your own description, the one you type into the form, has separate rules. They'r
 
 ## 1. The repo exists and is public
 
-The bot looks the repo up through the GitHub API. Private repos, typos and deleted repos all fail here.
+Private repos, typos and deleted repos all fail here, because the bot looks the repo up through the GitHub API and finds nothing.
 
-**Fix:** check the spelling of `owner/name`, and make sure the repo is public. If it was renamed, either name works, because the bot follows GitHub's redirect.
+**Fix:** check the spelling of `owner/name` and make sure the repo is public. A renamed repo works under either name, since the bot follows GitHub's redirect.
 
 ## 2. At least 30 days old
 
-Counted from the date the repo was created on GitHub. A month filters out the weekend projects that are never touched again, and the repos made only to be listed.
+A month filters out the weekend projects that are never touched again, and the repos made only to be listed. The clock starts on the day the repo was created on GitHub.
 
 **Fix:** wait. Come back once the repo is a month old.
 
 ## 3. A push in the last 90 days
 
-The bot reads the repo's last push date. A push to any branch counts.
+What matters is the repo's last push date, and a push to any branch counts.
 
-**Fix:** push something. If the project is finished and stable, that's fine, but it needs a sign of life in the last three months to be listed.
+**Fix:** push something. A finished, stable project is fine, but it needs a sign of life in the last three months to be listed.
 
 ## 4. Not archived
 
-An archived repo is read-only on GitHub, which tells people it's done.
+Archiving makes a repo read-only on GitHub, which tells people it's done.
 
-**Fix:** unarchive it under **Settings > General > Danger Zone**, if it's yours and still maintained.
+**Fix:** if it's yours and still maintained, unarchive it under **Settings > General > Danger Zone**.
 
 ## 5. Forks need their own commits
 

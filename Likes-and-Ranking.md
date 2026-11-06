@@ -15,7 +15,7 @@ That's the whole thing. To take a Like back, remove your 👍.
 | From a [trusted account](Trust-Checks), owners included | Reactions on comments in the thread |
 | On the thread the bot opened for that entry | A thread someone else opened about the repo |
 
-Every Like that counts is worth exactly one. Nobody's Like is weighted up or down, and that includes the repo's owner and our maintainers.
+Every Like that counts is worth exactly one. Nobody's Like is weighted up or down, and that includes the repo's owner and me.
 
 Only the bot can open threads in the Likes category, and only its threads are read. Anyone can comment on an entry's thread, so it's a good place to say what you use the repo for.
 
@@ -31,13 +31,15 @@ The **Top** tab, and each [category](Categories) list, is ordered by:
 2. GitHub stars, when two entries have the same number of Likes.
 3. Name, A to Z, when those tie too.
 
-Next to each rank, the arrow shows how far the entry has moved in the last 7 days. The Likes column shows how many it gained over the same week. Both come from a snapshot the bot saves once a day.
+Next to each rank, the arrow shows how far the entry has moved over the past week. The Likes column shows how many it gained. Both come from the daily snapshot the bot saves, the same comparison [Trending](#trending) uses.
 
 Entries with a [health warning](Removal-Policy#warnings) stay listed and ranked until they move to the archive. Hidden and archived entries aren't ranked.
 
 ## Trending
 
-The **Trending** tab ranks entries by the Likes they gained in the last 7 days, so a new repo can top it with a good week. An entry has to have gained at least one Like to appear. Entries flagged for a suspicious burst are left out until a maintainer has checked them.
+The **Trending** tab ranks entries by the Likes they gained over the past week. The bot compares today's count with the snapshot from a week ago, or with the oldest snapshot from the past week if that one is missing. The rank arrows and the Likes column use the same comparison.
+
+A repo needs a handful of new Likes in that week to appear, so one or two won't get it there. Newly submitted repos join Trending once they've been listed for a week. Flagged repos stay off Trending until I've reviewed them.
 
 ## New
 
@@ -55,25 +57,25 @@ If you've reacted and the count didn't move, it's almost always one of these:
 
 Your 👍 stays on the thread either way. If your account becomes trusted later, it counts from then on.
 
-## How we stop Like-gaming
+## How I stop Like-gaming
 
 Sock puppets are the obvious way to cheat a list like this: make a pile of accounts, Like your own repo with all of them. Three things get in the way.
 
 **The trust rule.** Accounts younger than 30 days, and accounts with no activity at all, don't count. A fresh batch of throwaway accounts moves nothing.
 
-**Burst detection.** A sudden spike of Likes, mostly from young accounts, is what bought votes look like. When the bot sees one, it flags the entry and opens an issue for a maintainer to review. While the flag is on:
+**Burst detection.** A sudden spike of Likes, mostly from young accounts, is what bought votes look like. When the bot sees one, it flags the entry and opens an issue for me to review. While the flag is on:
 
 - the entry stays listed and ranked as normal;
 - its Likes still count;
 - it's held out of Trending.
 
-The flag stays on until the spike has passed and a maintainer has closed the review. Only Likes that count can set it off, so nobody can get someone else's entry flagged by aiming throwaway accounts at it.
+The flag stays on until the spike has passed and I've closed the review. Only Likes that count can set it off, so nobody can get someone else's entry flagged by aiming throwaway accounts at it.
 
-**Drip detection.** Spread the same pattern over a week to stay under the burst check, and the bot spots that too. A drip doesn't flag the entry. It opens a review issue, and a maintainer takes a look.
+**Drip detection.** Spread the same pattern over a longer stretch to stay under the burst check, and the bot spots that too. A drip doesn't flag the entry. It opens a review issue, and I take a look.
 
 When a review turns up sock puppets, those accounts go on a private exclusion list, and their Likes stop counting on every entry. Accounts that are part of the abuse can also be blocked from the organization.
 
-We don't publish the exact numbers behind the burst and drip checks, since that would only tell people how to slip under them. Found a way past them anyway? That's a security issue, and we'd like to hear about it privately. See [Security](Security).
+I don't publish the exact numbers behind the burst and drip checks, since that would only tell people how to slip under them. Found a way past them anyway? That's a security issue, and I'd like to hear about it privately. See [Security](Security).
 
 ## Related
 

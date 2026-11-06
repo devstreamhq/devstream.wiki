@@ -1,10 +1,10 @@
 Most curated lists only ever grow. Repos stop being maintained, and nobody goes back to take them off. DevStream checks every entry once a week, and Likes never save an entry that has stopped being a good one to send people to.
 
-The check also gives owners a fair warning and a way back. Here's the whole lifecycle.
+The check also gives owners a fair warning and a way back.
 
 ## The weekly health check
 
-Every Monday at 06:00 UTC, the bot re-checks every listed, warned and archived entry. If a run fails or is skipped, a sweeper runs it again. A single entry can also be checked on demand, which is what a "dead" [report](Reporting-an-Entry) triggers.
+Every Monday at 06:00 UTC, the bot re-checks every listed, warned and archived entry. A single entry can also be checked on demand, which is what a "dead" [report](Reporting-an-Entry) triggers.
 
 The health check is lighter than the [Quality Bar](Quality-Bar) you pass to get in. It looks for two kinds of problem:
 
@@ -17,7 +17,7 @@ The health check is lighter than the [Quality Bar](Quality-Bar) you pass to get 
 | No OSI license any more | Removal |
 | No README any more, or one under 300 characters of prose | Removal |
 
-If the bot can't get a clear answer from GitHub, such as during an outage, it skips that entry for the week. A GitHub hiccup never removes anything.
+If GitHub can't give a clear answer for one repo, for example a README it can't read, the bot skips that repo this week. If GitHub is down, the whole run stops and nothing changes. A missed weekly run is re-run within about a day. Nothing is removed because of a hiccup.
 
 Every step below is announced in a comment on the entry's Discussion, so anyone watching the thread sees it.
 
@@ -54,18 +54,18 @@ A removed entry is gone from the list and the archive. If the repo is fixed late
 
 ## Renames and transfers
 
-When a repo is renamed or moves to a new owner, GitHub redirects the old name, and the bot follows it. At the next weekly check, the entry takes the new `owner/name`, the Discussion is retitled to match, and the Likes carry over. Nothing else changes.
+When a repo is renamed or moves to a new owner, GitHub redirects the old name, and the bot follows it. At the next weekly check, the entry takes the new `owner/name`, the Discussion is retitled to match, and the Likes carry over. Nothing else changes. Renames are followed automatically; the entry and its Likes thread are retitled, with no notice.
 
 Sometimes two entries end up pointing at the same repo, for example when a project absorbs another. The entry that was listed first is kept. The other is folded into it: it's taken off the list, its Discussion gets a comment explaining why and a title starting "Removed:", and Likes count on the kept entry's thread from then on.
 
 ## Hidden and superseded entries
 
-Two more states come from moderators, not the weekly check.
+Two more states come from me, not the weekly check.
 
 | State | How it happens | What it means |
 | --- | --- | --- |
-| **Hidden** | Enough [reports](Reporting-an-Entry) from established accounts, or a maintainer's decision | Off the list while a maintainer reviews it |
-| **Superseded** | A maintainer decides another repo has replaced it, usually after a "Replaced by something better" report | Off the live list, shown on the archive page |
+| Hidden | Enough [reports](Reporting-an-Entry) from established accounts, or my decision | Off the list while I review it |
+| Superseded | I decide another repo has replaced it, usually after a "Replaced by something better" report | Off the live list, shown on the archive page |
 
 The weekly check leaves both alone.
 

@@ -1,5 +1,3 @@
-The questions people ask most, with short answers and a link to the full story.
-
 ## Submitting
 
 ### Can I submit my own repo?
@@ -38,7 +36,7 @@ Yes, once, like everyone else. Nobody's Like counts for more.
 
 ### What happens if someone buys Likes for a repo?
 
-A sudden spike of Likes from young accounts gets the entry flagged, held out of Trending and sent to a maintainer. Sock puppets that turn up in a review stop counting everywhere. See [How we stop Like-gaming](Likes-and-Ranking#how-we-stop-like-gaming).
+A sudden spike of Likes from young accounts gets the entry flagged, held out of Trending and sent to me for review. Sock puppets that turn up in a review stop counting everywhere. See [How I stop Like-gaming](Likes-and-Ranking#how-i-stop-like-gaming).
 
 ## Leaving the list
 
@@ -52,13 +50,13 @@ No. The bot follows GitHub's redirect at the next weekly check, renames the entr
 
 ### I own a listed repo and want it taken off.
 
-Open a [report](Reporting-an-Entry) with the reason "Something else", say you're the owner, and a maintainer will take it off.
+Open a [report](Reporting-an-Entry) with the reason "Something else", say you're the owner, and I'll take it off.
 
 ## Everything else
 
 ### Who decides what's on the list?
 
-Mostly the rules on these pages, applied by the bot. A maintainer reviews anything the bot can't decide, every report, and every flagged burst of Likes. [GOVERNANCE.md](https://github.com/devstreamhq/devstream/blob/main/GOVERNANCE.md) has the detail.
+Mostly the rules on these pages, applied by the bot. I review anything the bot can't decide, the reports that make it through the bot's first pass, and every flagged burst of Likes. [GOVERNANCE.md](https://github.com/devstreamhq/devstream/blob/main/GOVERNANCE.md) has the detail.
 
 ### Can I list a repo that isn't on GitHub?
 

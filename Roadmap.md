@@ -25,7 +25,7 @@ Hardening, mostly where someone would try to cheat or knock a bot over:
 - keeping Like-burst records safe when a write fails;
 - letting old reports expire, and remembering when a hidden entry has been cleared;
 - catching restrictions written into the prose of an otherwise open-source license;
-- sending a submission to a maintainer when the bot can't decide it, instead of leaving it waiting.
+- sending a submission to me when the bot can't decide it, instead of leaving it waiting.
 
 ## v0.3 Polish
 

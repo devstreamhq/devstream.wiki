@@ -27,8 +27,8 @@ Plenty of repos could sit in two. Ask what someone would be trying to do when th
 
 ## Wrong category?
 
-If an entry has landed in the wrong place, [report it](Reporting-an-Entry) with the reason "Wrong category" and say where it belongs. A maintainer moves it.
+If an entry has landed in the wrong place, [report it](Reporting-an-Entry) with the reason "Wrong category" and say where it belongs. I move it.
 
 ## Adding a category
 
-Only maintainers add categories, and the bar is high: every extra category makes the sidebar longer and each list thinner. Make the case in [Ideas](https://github.com/devstreamhq/devstream/discussions/categories/ideas): what would go in it, and why none of the 13 fits.
+I'm the only one who adds categories, and the bar is high: every extra category makes the sidebar longer and each list thinner. Make the case in [Ideas](https://github.com/devstreamhq/devstream/discussions/categories/ideas): what would go in it, and why none of the 13 fits.

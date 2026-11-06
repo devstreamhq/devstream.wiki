@@ -5,7 +5,7 @@ Found a repo people should know about? It can be yours or somebody else's. Fill 
 Two things save you a rejected submission:
 
 - **Check your account.** It needs to be at least 30 days old, with a public repo or some contribution in the last year. [Trust Checks](Trust-Checks) has the detail.
-- **Check the repo.** Run it past the [Quality Bar](Quality-Bar). The checks that trip people up most are the 30-day age, the license and the "2 of 7 extras".
+- **Check the repo.** Run it past the [Quality Bar](Quality-Bar). Checks worth looking at first: the 30-day age, the license and the "2 of 7 extras".
 
 ## Submit it
 
@@ -21,9 +21,9 @@ The bot answers on the issue, usually within a few minutes.
 
 | Result | What you see |
 | --- | --- |
-| **Accepted** | The issue gets the `accepted` label and a comment. The bot opens a pull request that adds the repo to `data/entries.json`, and it merges on its own once the checks pass. Within the hour the repo gets its own Discussion, and Likes start counting. |
-| **Rejected** | A comment lists every reason, and the issue closes with the `rejected` label. Fix what it says, then open a **new** submission. Editing the old issue doesn't run the checks again. |
-| **Something broke on our side** | A comment says so, and a maintainer is pinged. You don't need to do anything. |
+| Accepted | The issue gets the `accepted` label and a comment. The bot opens a pull request that adds the repo to `data/entries.json`, and it merges on its own once the checks pass. Within the hour the repo gets its own Discussion, and Likes start counting. |
+| Rejected | A comment lists every reason, and the issue closes with the `rejected` label. Fix what it says, then open a **new** submission. Editing the old issue doesn't run the checks again. |
+| Something broke on my side | A comment says so, and I'm pinged. You don't need to do anything. |
 
 If GitHub drops the run, a sweeper picks the submission up again within about 15 minutes.
 

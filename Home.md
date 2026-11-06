@@ -16,7 +16,7 @@ The [leaderboard](https://devstream.jamesconway.dev) has three tabs:
 | Tab | What you see |
 | --- | --- |
 | **Top** | Every listed repo, ordered by Likes. |
-| **Trending** | The repos that picked up the most Likes in the last 7 days. |
+| **Trending** | The repos that picked up the most Likes over the past week. |
 | **New** | The most recently added repos first. |
 
 Pick a category in the sidebar to see one of the [13 lists](Categories), or filter by language. Click a column header to sort by Likes, stars or last commit. The **Like** button on each row opens that repo's Discussion, where a 👍 on the post is your Like.
@@ -59,4 +59,4 @@ Repos that have gone quiet live on the [archive page](https://devstream.jamescon
 - [Security](Security): reporting a vulnerability privately.
 - [Roadmap](Roadmap): the three milestones.
 
-Got a question these pages don't answer? Ask in [Discussions Q&A](https://github.com/devstreamhq/devstream/discussions/categories/q-a), and we'll add the answer here.
+Got a question these pages don't answer? Ask in [Discussions Q&A](https://github.com/devstreamhq/devstream/discussions/categories/q-a), and I'll add the answer here.
