@@ -36,7 +36,7 @@ The description is the line people read under the repo name, so the rules keep i
 | 10 to 140 characters, after tidying | `Fast CLI.` |
 | No links, web addresses or IP addresses | `See example.com for docs` |
 | No `@` mentions | `Built by @someone` |
-| None of these characters: `<` `>` `[` `]` `(` `)` `*` `_` `#`, or a backtick | `A **fast** git client` |
+| None of these characters: `<` `>` `[` `]` `(` `)` `*` `_`, or a backtick. A `#` only straight after a letter, as in C# | `A **fast** git client` |
 | No more than 2 emoji in a row | `Fast 🚀🚀🚀` |
 | No words longer than 5 letters in ALL CAPS | `The FASTEST git client` |
 | One alphabet per word, so no Latin letters mixed with Cyrillic or Greek | A word that swaps a Latin "a" for a Cyrillic one |
