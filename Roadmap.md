@@ -19,11 +19,11 @@ Everything between "the bots work" and "people can use it":
 
 ## v0.2 Trust & Trending
 
-Hardening, mostly where someone would try to cheat or knock a bot over. Most of this has already landed: entries are tracked by repo ID, Like-burst records survive a failed write, old reports expire, license restrictions are caught, and a submission the bot can't decide comes to me. What's left is on the board.
+Hardening, mostly where someone would try to cheat or knock a bot over. All of it has landed on `main`: entries are tracked by repo ID, Like-burst records survive a failed write, old reports expire, license restrictions are caught, and a submission the bot can't decide comes to me. It's waiting for the next release.
 
 ## v0.3 Polish
 
-Edge cases and tidying in the description filter, the README and community checks, the GitHub client and the data files. Much of this landed early too; the board shows what's left.
+Edge cases and tidying in the description filter, the README and community checks, the GitHub client and the data files. That's all on `main` too, and it ships in the same release.
 
 ## Have an idea?
 

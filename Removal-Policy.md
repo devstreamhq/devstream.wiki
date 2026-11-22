@@ -6,7 +6,7 @@ The check also gives owners a fair warning and a way back.
 
 Every Monday at 06:45 UTC, the bot re-checks every listed, warned and archived entry. A single entry can also be checked on demand, which is what a "dead" [report](Reporting-an-Entry) triggers.
 
-The health check is lighter than the [Quality Bar](Quality-Bar) you pass to get in. It looks for two kinds of problem:
+The health check is lighter than the [Quality Bar](Quality-Bar) you pass to get in. Every problem it finds leads to one of two outcomes, a warning (then the archive) or removal:
 
 | Problem | What happens |
 | --- | --- |
