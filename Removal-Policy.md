@@ -51,7 +51,9 @@ Removal is for repos that are gone, or that no longer meet the basics. It's quic
 
 In practice that's one week of notice. Fix the problem in between and the notice is cancelled. If the second sighting doesn't happen within 14 days of the first, for example because a run was skipped, the bot treats the next sighting as a fresh start and posts a new notice.
 
-A removed entry is gone from the list and the archive. If the repo is fixed later, it's welcome back through a normal [submission](Submitting-a-Repo).
+A removed entry is gone from the list and the archive, and so are its Likes. Its Discussion is retitled "Removed:", which matters more than it sounds: whatever turns up at that name next starts from zero, so nobody can take over a dead repo's name and walk off with its ranking. If the repo is fixed later, it's welcome back through a normal [submission](Submitting-a-Repo), with a fresh thread.
+
+Flagged entries get the same treatment. While I'm reviewing a flag, the bot won't warn or archive the entry, but a repo that's gone or has lost its license or README still comes off the list.
 
 ## Renames and transfers
 

@@ -32,9 +32,9 @@ A contribution here is anything on your GitHub contribution graph: commits, issu
 Hiding an entry is a big step, so reports only hide one when they come from accounts with a longer history. An account is established when it's trusted and also:
 
 - at least 1 year old, and
-- has 50 or more contributions in the last 365 days, or owns 3 or more repos that aren't forks.
+- has 50 or more contributions in the last 365 days, or owns 3 or more repos that aren't forks, aren't empty and are at least 90 days old.
 
-Forks don't count toward the 3, because a fork takes one click.
+Why so fussy about the 3? A fork takes one click, and so does an empty repo. Anyone could make three of either on the morning they wanted something hidden. Three real repos from months ago can't be conjured up that way.
 
 ## What the messages mean
 
